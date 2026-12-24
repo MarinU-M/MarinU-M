@@ -33,6 +33,18 @@ function App() {
     };
   }, [activeModal]);
 
+  useEffect(() => {
+    if (!activeModal) return;
+    const { body, documentElement } = document;
+    const scrollbarWidth = window.innerWidth - documentElement.clientWidth;
+    body.style.overflow = "hidden";
+    body.style.paddingRight = `${scrollbarWidth}px`;
+    return () => {
+      body.style.overflow = "";
+      body.style.paddingRight = "";
+    };
+  }, [activeModal]);
+
   return (
     <div className="App">
       <SideBar />
