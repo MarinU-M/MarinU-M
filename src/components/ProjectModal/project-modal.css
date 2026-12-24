@@ -18,6 +18,12 @@
   color: #151413;
 }
 
+.project-modal__archived {
+  margin-top: 0.5em;
+  font-style: italic;
+  color: #65513f;
+}
+
 @media screen and (max-width: 900px) {
   .project-modal__screenshot {
     height: 280px;

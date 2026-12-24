@@ -37,3 +37,12 @@ test("calls onSelectedCard when a card is clicked", () => {
     expect.objectContaining({ title: "J.A.I LLC Website" })
   );
 });
+
+test("marks archived projects", () => {
+  render(
+    <MemoryRouter>
+      <Project onSelectedCard={noop} />
+    </MemoryRouter>
+  );
+  expect(screen.getAllByText("Archived")).toHaveLength(4);
+});

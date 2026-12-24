@@ -13,6 +13,7 @@ function ProjectCard({ item, onSelectedCard }) {
         alt="Project screenshot"
       />
       <h3 className="project-card__title">{item.title}</h3>
+      {item.archived && <span className="project-card__archived">Archived</span>}
     </li>
   );
 }
